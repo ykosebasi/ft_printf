@@ -12,30 +12,30 @@
 
 #include "ft_printf.h"
 
-int ft_printf(const char *format, ...)
+int	ft_printf(const char *format, ...)
 {
-    va_list args;
-    size_t  i;
-    size_t  total_count;
-    
-    i = 0;
-    total_count = 0;
-    va_start(args, format);
-    while(format[i] != '\0')
-    {
-        if(format[i] == '%')
-        {
-            i++;
-            if (format[i] != '\0')
-                ft_format_type(format[i], args, &total_count);
-        }
-        else
-        {
-            write(1, &format[i], 1);
-            total_count++;
-        }
-        i++;
-    }
-    va_end(args);
-    return (total_count);
+	va_list	args;
+	size_t	i;
+	size_t	total_count;
+
+	i = 0;
+	total_count = 0;
+	va_start(args, format);
+	while (format[i] != '\0')
+	{
+		if (format[i] == '%')
+		{
+			i++;
+			if (format[i] != '\0')
+				ft_format_type(format[i], args, &total_count);
+		}
+		else
+		{
+			write(1, &format[i], 1);
+			total_count++;
+		}
+		i++;
+	}
+	va_end(args);
+	return (total_count);
 }

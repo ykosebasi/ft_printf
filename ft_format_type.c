@@ -12,7 +12,20 @@
 
 #include "ft_printf.h"
 
-ft_format_type(char c, va_list arg, size_t char_count)
+void	ft_format_type(char c, va_list args, size_t *char_count)
 {
-
+	if (c == 'c')
+		ft_print_char(va_arg(args, int), char_count);
+	else if (c == 's')
+		ft_print_str(va_arg(args, char *), char_count);
+	else if (c == 'd' || c == 'i')
+		ft_print_int(va_arg(args, int), char_count);
+	else if (c == 'u')
+		ft_print_unsigned(va_arg(args, unsigned int), char_count);
+	else if (c == 'x' || c == 'X')
+		ft_print_hex(va_arg(args, unsigned int), c, char_count);
+	else if (c == 'p')
+		ft_print_ptr(va_arg(args, void *), char_count);
+	else if (c == '%')
+		ft_print_char('%', char_count);
 }

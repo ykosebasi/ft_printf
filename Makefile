@@ -3,8 +3,8 @@ NAME = libftprintf.a
 CC = cc
 CFLAGS = -Wall -Wextra -Werror
 
-SRCS = ft_format_type.c ft_printf.c ft_print_char.c ft_print_ptr.c \
-	   ft_print_hex.c ft_print_int.c ft_print_str.c ft_print_unsigned.c \
+SRCS = ft_format_type.c ft_printf.c ft_print_char.c ft_print_pointer.c \
+	   ft_print_hexadecimal.c ft_print_integer.c ft_print_string.c ft_print_unsigned.c
 
 OBJS = $(SRCS:.c=.o)
 

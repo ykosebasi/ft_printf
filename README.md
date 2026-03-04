@@ -41,6 +41,8 @@ cc main.c libftprintf.a
 
 Proje geliştirilirken aşağıdaki kaynaklardan yararlanılmıştır:
 
+https://youtu.be/oDC208zvsdg?si=fFU3HhJbK6eVcu39
+https://www.tutorialspoint.com/cprogramming/c_variadic_functions.htm
 
 
 ## AI USAGE
